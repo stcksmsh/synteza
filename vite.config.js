@@ -6,5 +6,5 @@ import { defineConfig } from "vite";
 // variable BASE_PATH to "/" instead of editing this file — the deploy
 // workflow passes it through.
 export default defineConfig({
-  base: process.env.BASE_PATH || "/hysteresis/",
+  base: process.env.BASE_PATH || "/synteza/",
 });
